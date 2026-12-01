@@ -1,0 +1,43 @@
+{
+  "name": "Hotel Shri Ram Restaurant",
+  "altName": "Lodging & Boarding",
+  "tagline": "NH 4, Sutagatti",
+  "description": "Hotel Shri Ram Restaurant - Lodging & Boarding, NH 4 (Pune-Bengaluru Highway), Sutagatti, Belagavi district, Karnataka. View our digital menu.",
+  "logo": "assets/logo/hotel-shri-ram-logo.svg",
+  "coverImage": "",
+  "phone": "",
+  "whatsapp": "",
+  "whatsappMessage": "Hello Hotel Shri Ram! I saw your digital menu and would like to know more.",
+  "email": "",
+  "address": "NH 4, Pune - Bengaluru Highway, Sutagatti, Karnataka 591243",
+  "googleMapsUrl": "https://maps.app.goo.gl/UjEi1gsebCwifjAZ8",
+  "cornerLocation": true,
+  "googleReviewUrl": "",
+  "googleRating": 0,
+  "headerActions": [],
+  "instagram": "",
+  "facebook": "",
+  "website": "",
+  "currency": "₹",
+  "cuisine": [],
+  "priceRange": "",
+  "announcements": [
+    "🙏 Welcome to Hotel Shri Ram Restaurant!",
+    "🏨 Lodging & Boarding available.",
+    "📍 NH 4, Pune - Bengaluru Highway, Sutagatti."
+  ],
+  "notice": "",
+  "footerNote": "",
+  "timezone": "Asia/Kolkata",
+  "openingHours": [],
+  "deliveryPartnersLabel": "Also available on",
+  "deliveryPartners": [],
+  "siteUrl": "",
+  "theme": {
+    "primary": "#8B0000",
+    "secondary": "#FFF0C9",
+    "accent": "#C9A227",
+    "logoShape": "rounded"
+  },
+  "contentLang": "en"
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Hotel Shri Ram Restaurant">
+  <rect width="240" height="240" fill="#FFFFFF"/>
+  <circle cx="120" cy="104" r="78" fill="#8B0000"/>
+  <circle cx="120" cy="104" r="70" fill="none" stroke="#C9A227" stroke-width="3"/>
+  <text x="120" y="130" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-weight="700" fill="#FFF0C9">SR</text>
+  <text x="120" y="204" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" letter-spacing="1" fill="#8B0000">HOTEL SHRI RAM</text>
+  <text x="120" y="226" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" letter-spacing="2" fill="#C9A227">LODGING &amp; BOARDING</text>
+</svg>
